@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MultiSplitAirCon.label>climatisation multisplit</MultiSplitAirCon.label>
+  <MultiSplitAirCon.description>Vous permet de construire des climatisations multisplits, dont les unités extérieures sont reliées à des unités intérieures et à des chambres froides.</MultiSplitAirCon.description>
+  <LogBoilers.label>chauffage</LogBoilers.label>
+  <LogBoilers.description>Vous permet de construire des chaudières à bois, qui chauffent les pièces et, placées à côté des baignoires, l'eau du bain.</LogBoilers.description>
+  <CentralHeating.label>chauffage central</CentralHeating.label>
+  <CentralHeating.description>Vous permet de construire un chauffage central avec radiateurs, ballons d'eau chaude, chaudières et thermostats.</CentralHeating.description>
+  <GeothermalHeating.label>chauffage géothermique</GeothermalHeating.label>
+  <GeothermalHeating.description>Vous permet de construire sur les geysers des chauffe-eau géothermiques, qui alimentent le chauffage central et les ballons d'eau chaude.</GeothermalHeating.description>
+</LanguageData>

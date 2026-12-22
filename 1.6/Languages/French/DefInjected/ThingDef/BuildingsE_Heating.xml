@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Thermostat.label>thermostat</Thermostat.label>
+  <Thermostat.description>Commande les chaudières électriques et à chemfuel. On peut en placer plusieurs. Se raccorde à la plomberie ordinaire.</Thermostat.description>
+  <LogBoiler.label>chaudière à bois</LogBoiler.label>
+  <LogBoiler.description>Produit 2 000 unités de chauffage pour les radiateurs et ballons d'eau chaude raccordés. Chauffe la pièce et les baignoires voisines. Consomme du bois.</LogBoiler.description>
+  <LogBoiler.comps.CompBoiler.GizmoLabel>Mode puissance</LogBoiler.comps.CompBoiler.GizmoLabel>
+  <GasBoiler.label>chaudière à chemfuel</GasBoiler.label>
+  <GasBoiler.description>Produit 2 000 unités de chauffage pour les radiateurs et ballons d'eau chaude. Consomme du chemfuel. Peut être commandée par des thermostats.</GasBoiler.description>
+  <GasBoiler.comps.CompBoiler.GizmoLabel>Mode puissance</GasBoiler.comps.CompBoiler.GizmoLabel>
+  <ElectricBoiler.label>chaudière électrique</ElectricBoiler.label>
+  <ElectricBoiler.description>Produit une quantité variable d'unités de chauffage pour les radiateurs et ballons d'eau chaude. Puissance réglée à la main. Peut être commandée par des thermostats.</ElectricBoiler.description>
+  <ElectricBoiler.comps.CompBoiler.GizmoLabel>Mode puissance</ElectricBoiler.comps.CompBoiler.GizmoLabel>
+  <SolarHeater.label>chauffe-eau solaire</SolarHeater.label>
+  <SolarHeater.description>Chauffe les ballons d'eau chaude et les radiateurs grâce au soleil. De 0 à 2 000 unités de chauffage selon la lumière et la température ambiante.</SolarHeater.description>
+  <SolarHeater.comps.CompBoilerSolar.GizmoLabel>Mode puissance</SolarHeater.comps.CompBoilerSolar.GizmoLabel>
+  <GeothermHeater.label>chauffe-eau géothermique</GeothermHeater.label>
+  <GeothermHeater.description>Chauffe les ballons d'eau chaude et les radiateurs grâce à la chaleur géothermique. 3 700 unités de chauffage.</GeothermHeater.description>
+  <GeothermHeater.comps.CompGeoBoiler.GizmoLabel>Mode puissance</GeothermHeater.comps.CompGeoBoiler.GizmoLabel>
+  <RadiatorStuffed.description>Chauffe les pièces avec l'eau chaude des chaudières. Utilise 100 unités de chauffage.</RadiatorStuffed.description>
+  <RadiatorStuffed.label>radiateur</RadiatorStuffed.label>
+  <RadiatorLarge.description>Trois fois plus puissant qu'un radiateur ordinaire. Utile dans les grandes pièces. Utilise 300 unités de chauffage.</RadiatorLarge.description>
+  <RadiatorLarge.label>grand radiateur</RadiatorLarge.label>
+  <RadiatorTowelRail.description>Un sèche-serviettes de salle de bain qui en impose.</RadiatorTowelRail.description>
+  <RadiatorTowelRail.label>sèche-serviettes</RadiatorTowelRail.label>
+  <CeilingFan.description>Rafraîchit une pièce en brassant l'air. Comprend une lampe.</CeilingFan.description>
+  <CeilingFan.label>ventilateur de plafond 2x2</CeilingFan.label>
+  <CeilingFanS.description>Rafraîchit une pièce en brassant l'air. Comprend une lampe.</CeilingFanS.description>
+  <CeilingFanS.label>ventilateur de plafond 1x1</CeilingFanS.label>
+  <AirConOutdoorUnit.label>unité extérieure de climatisation</AirConOutdoorUnit.label>
+  <AirConOutdoorUnit.description>Unité de climatisation multisplit. À placer dehors et à raccorder à des unités intérieures ou de chambre froide. Puissance réglable, de 100 à 1 000 unités de refroidissement.</AirConOutdoorUnit.description>
+  <AirconIndoorUnit.label>unité intérieure de climatisation</AirconIndoorUnit.label>
+  <AirconIndoorUnit.description>Unité intérieure de climatisation pour les pièces. À raccorder à des unités extérieures. Utilise 100 unités de refroidissement.</AirconIndoorUnit.description>
+  <FreezerUnit.label>unité de chambre froide</FreezerUnit.label>
+  <FreezerUnit.description>Une unité qui permet de créer une chambre froide. À raccorder à des unités extérieures de climatisation. Utilise 300 unités de refroidissement.</FreezerUnit.description>
+</LanguageData>

@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DesignatorRemovePlumbing>Retirer les tuyaux</DesignatorRemovePlumbing>
+  <DesignatorRemovePlumbingDesc>Désigne les parties d'un type de tuyau à déconstruire.</DesignatorRemovePlumbingDesc>
+  <RemovePlumbing>Retirer la plomberie</RemovePlumbing>
+  <RemoveAirCon>Retirer la climatisation</RemoveAirCon>
+  <LowCoolingCap>Refroidissement insuffisant. Construisez d'autres unités extérieures.</LowCoolingCap>
+  <LowWaterTemp>Eau pas assez chaude</LowWaterTemp>
+  <LowWaterTempDesc>L'eau de ce ballon n'est pas assez chaude ; les colons qui comptent sur l'eau chaude pourraient s'agacer.\n\nAllumez des chaudières, augmentez la puissance de chauffage ou ajoutez un ballon d'eau chaude.</LowWaterTempDesc>
+  <WaterTemp>Température de l'eau : {0}</WaterTemp>
+  <ConnectedHeatingCapacity>Demande/capacité raccordée : {0} / {1} U ({2})</ConnectedHeatingCapacity>
+  <ConnectedCoolingCapacity>Demande/capacité raccordée : {0} / {1} U ({2})</ConnectedCoolingCapacity>
+  <HeatingUnits>Chauffage utilisé : {0} U</HeatingUnits>
+  <CoolingUnits>Refroidissement utilisé : {0} U</CoolingUnits>
+  <HeatingMode>Chauffage/puissance : {0} U / {1} W</HeatingMode>
+  <CoolingMode>Refroidissement/puissance : {0} U / {1} W</CoolingMode>
+  <AirconLoad>Charge du compresseur : {0}</AirconLoad>
+  <CoolingEfficiencyGood>Efficacité : {0}</CoolingEfficiencyGood>
+  <CoolingEfficiencyBad>Efficacité : {0}, surchauffe</CoolingEfficiencyBad>
+  <TargetTemp>Température minimale : {0}</TargetTemp>
+  <LowerPower>Réduire la puissance</LowerPower>
+  <LowerPowerDesc>Réduit la puissance de chauffage.</LowerPowerDesc>
+  <RaisePower>Augmenter la puissance</RaisePower>
+  <RaisePowerDesc>Augmente la puissance de chauffage.</RaisePowerDesc>
+  <HotwaterCapacity>Capacité d'eau chaude : {0}</HotwaterCapacity>
+  <OverrideThermostat>Ignorer le thermostat</OverrideThermostat>
+  <OverrideThermostatDesc>Force la chaudière à fonctionner en continu.</OverrideThermostatDesc>
+  <MustPlaceFreezerWithFreeSpaces>Les bouches d'évacuation doivent rester dégagées !</MustPlaceFreezerWithFreeSpaces>
+  <SolarEfficiencyCold>Trop froid</SolarEfficiencyCold>
+  <SolarEfficiencyRoof>Sous un toit</SolarEfficiencyRoof>
+  <SolarEfficiencyGood>Unités de chauffage (efficacité) : {0} U ({1})</SolarEfficiencyGood>
+  <RadCurrentCap>Température du radiateur : {0}</RadCurrentCap>
+  <ThermostatSetupWarning>Thermostat ignoré à cause des ballons d'eau chaude. Réglez tous les ballons raccordés sur le mode thermostat.</ThermostatSetupWarning>
+  <HotWaterTankUseThermostat>Mode thermostat</HotWaterTankUseThermostat>
+  <HotWaterTankUseThermostatDesc>Allume les chaudières pendant 1 heure quand le ballon est trop froid. Si désactivé, les chaudières fonctionnent en continu et ignorent les thermostats des pièces.</HotWaterTankUseThermostatDesc>
+  <CommandDesignateOpenCloseValveLabel>Actionner la vanne</CommandDesignateOpenCloseValveLabel>
+  <CommandDesignateOpenCloseValveDesc>Ouvre ou ferme la vanne.</CommandDesignateOpenCloseValveDesc>
+  <ValveClosed>Vanne fermée</ValveClosed>
+  <dbh.restartconfirm>Redémarrer</dbh.restartconfirm>
+  <dbh.ModRemove>Aide au retrait du mod</dbh.ModRemove>
+  <dbh.ModRemoveDesc>Étapes :\n\n1 : sauvegardez votre partie juste après avoir confirmé\n2 : revenez au menu principal, désactivez le mod et redémarrez le jeu\n3 : chargez votre sauvegarde, ignorez les erreurs et sauvegardez de nouveau\nChargez encore une fois la sauvegarde : il ne devrait plus y avoir d'erreurs liées aux defs ou aux classes de Bad Hygiene !</dbh.ModRemoveDesc>
+  <QuitToMenuToChange>Revenez au menu principal pour changer ce réglage.</QuitToMenuToChange>
+  <CoolingEfficiency>Efficacité du refroidissement</CoolingEfficiency>
+  <CoolingEfficiencyTip>Détermine si une forte température réduit l'efficacité du refroidissement, comme pour un climatiseur ordinaire</CoolingEfficiencyTip>
+  <MainFeatures>Fonctions principales</MainFeatures>
+  <ExperimentalFeatures>Fonctions expérimentales</ExperimentalFeatures>
+  <dbh.ExtraFeatures>Fonctions supplémentaires</dbh.ExtraFeatures>
+  <HygieneWiki>Wiki de Bad Hygiene</HygieneWiki>
+  <HygieneWikiDesc>Ouvre le wiki de Bad Hygiene</HygieneWikiDesc>
+</LanguageData>
