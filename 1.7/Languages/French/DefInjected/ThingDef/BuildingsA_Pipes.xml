@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <HeatingPipe.label>tuyau de chauffage</HeatingPipe.label>
+  <HeatingPipe.description>Un tuyau qui relie les équipements du chauffage central.</HeatingPipe.description>
+  <HeatingPipeHidden.label>tuyau de chauffage (caché)</HeatingPipeHidden.label>
+  <HeatingPipeHidden.description>Un tuyau qui relie les équipements du chauffage central (caché).</HeatingPipeHidden.description>
+  <airPipe.label>tuyau de climatisation</airPipe.label>
+  <airPipe.description>Un tuyau qui relie les unités de climatisation.</airPipe.description>
+  <airPipeHidden.label>tuyau de climatisation (caché)</airPipeHidden.label>
+  <airPipeHidden.description>Un tuyau qui relie les unités de climatisation (caché).</airPipeHidden.description>
+</LanguageData>
